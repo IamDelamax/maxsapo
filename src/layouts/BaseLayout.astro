@@ -108,6 +108,10 @@ const jsonLd = {
     <title>{title}</title>
   </head>
   <body>
+    <a class="promo-bar" href={t.promo.href} target="_blank" rel="noopener">
+      <span class="promo-bar-text">{t.promo.text}</span>
+      <span class="promo-bar-cta">{t.promo.cta} →</span>
+    </a>
     <header class="site-header">
       <div class="container header-inner">
         <a class="logo" href={lang === 'ru' ? '/ru/' : '/'} aria-label="Max Sapo home">
