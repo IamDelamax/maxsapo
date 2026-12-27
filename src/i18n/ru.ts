@@ -26,6 +26,12 @@ export const ru: Content = {
     { label: 'Работа', href: '/ru/work' },
   ],
 
+  promo: {
+    text: '🎉 17 января — мой 37-й день рождения в SF: живой концерт и DJ-сет в The Longe',
+    cta: 'Купить билет',
+    href: 'https://minitickets.com/event/delamax',
+  },
+
   meta: {
     title: 'Макс Сапо — Google Cloud TPU, фаундер, CFA, рэпер',
     description:
