@@ -25,6 +25,12 @@ export const en = {
     { label: 'Work', href: '/work' },
   ],
 
+  promo: {
+    text: '🎉 Jan 17 — my 37th birthday party in SF: live concert + DJ set at The Longe',
+    cta: 'Get tickets',
+    href: 'https://minitickets.com/event/delamax',
+  },
+
   meta: {
     title: 'Max Sapo — Google Cloud TPU, founder, CFA, rapper',
     description:
